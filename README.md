@@ -22,8 +22,8 @@ Crypto news and on-chain intelligence.
 | **Telegram bot**: wallet and market cap alerts, token checks | Live |
 | **Public API**: read-only, no key | Live |
 | **$NIORA token** | Not launched. No contract address exists yet |
-| **Mobile app, staking, mining** | Planned. No date set |
-| **Outside audit** | None |
+| **Mobile app, staking, mining** | Coming soon |
+| **Outside audit** | Coming soon |
 
 **Any token or address using the NIORA name today is not ours.** The contract will be published on [nioraintel.com](https://www.nioraintel.com) at launch.
 
